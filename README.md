@@ -1,15 +1,5 @@
 # Nicholas Zhao
 
-PhD researcher in Electrical and Electronic Engineering at Imperial College London, supervised by Professor Cong Ling. Expected completion: January 2027.
-
-I work on quantum algorithms for sampling, with interests in quantum walks, quantum signal processing and lattice cryptography.
-
-## Selected work
-
-- [ancilla-efficient-qsample](https://github.com/nicholaszhao-19/ancilla-efficient-qsample): code for my IEEE QCE 2026 paper. A full-state simulation on a 2 × 4 Ising ladder gives a joint trace distance of 1.08 × 10⁻⁴ at requested error 10⁻³.
-- [qflow-compiler](https://github.com/nicholaszhao-19/qflow-compiler): reversible phase-oracle compiler for learned wavefunction flows. Precision-aware tensor trains cut projected T count by 20.9% to 60.6% against uniform precision.
-- [ttc-operatorbench](https://github.com/nicholaszhao-19/ttc-operatorbench): evaluation harness for code generation under test-time compute budgets. On HumanEval+, stopping at the first public-test pass reached 80.5% with 72.5% fewer candidate calls.
-
 ## Papers
 
 - Hao Yan, Nicholas Zhao. *FALCON++: Shorter Signatures without NTRU Smoothing Estimates.* [IACR ePrint 2026/2226](https://eprint.iacr.org/2026/2226)
